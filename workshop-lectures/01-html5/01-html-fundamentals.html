@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 01 | HTML5 Fundamentals, Tables, Lists &amp; Embeds</title>
+    <link rel="icon" type="image/svg+xml" href="assets/brand-logo.svg">
+</head>
+<body>
+    <header>
+        <h1>Web Computing Workshop — HTML5 Fundamentals</h1>
+        <p>Welcome, Aniket Aragkar!</p>
+    </header>
+
+    <main>
+        <!-- External Link & Image -->
+        <section>
+            <h2>1. Hyperlinks &amp; External Reference</h2>
+            <p>
+                Visit the
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs HTML Reference
+                </a>
+                for official element documentation.
+            </p>
+            <p>
+                <strong><em><span style="color: #b91c1c;">Semantic markup</span> forms the structural backbone of accessible, maintainable web applications before any CSS styling is applied.</em></strong>
+            </p>
+        </section>
+
+        <!-- HTML Table -->
+        <section>
+            <h2>2. Structured Data Table</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <caption>Workshop Module Schedule Overview</caption>
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Participant Name</th>
+                        <th>Track</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Aniket Aragkar</td>
+                        <td>Full-Stack &amp; Cloud</td>
+                        <td>TE-IT</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Srushti Chavan</td>
+                        <td>Cloud &amp; DevOps</td>
+                        <td>TE-IT</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Arshad B.</td>
+                        <td>Frontend Engineering</td>
+                        <td>TE-IT</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Lists: Unordered, Ordered, Description -->
+        <section>
+            <h2>3. HTML Lists</h2>
+
+            <h3>Core Frontend Stack (Unordered List)</h3>
+            <ul>
+                <li>HTML5 — Document Structure</li>
+                <li>CSS3 — Visual Presentation &amp; Responsive Layouts</li>
+                <li>JavaScript — Client-Side Interactivity</li>
+            </ul>
+
+            <h3>Deployment Pipeline Stages (Ordered List)</h3>
+            <ol>
+                <li>Write and validate local source code</li>
+                <li>Commit and push changes to GitHub</li>
+                <li>Deploy to cloud hosting (GitHub Pages / AWS S3 / EC2)</li>
+            </ol>
+
+            <h3>Web Terminology (Description List)</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language — defines webpage structure and semantics.</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets — controls layout, typography, and responsive design.</dd>
+                <dt>HTTP / HTTPS</dt>
+                <dd>HyperText Transfer Protocol (Secure) — governs browser-to-server communication over TLS.</dd>
+            </dl>
+        </section>
+
+        <!-- Block Containers & Local Images -->
+        <section>
+            <h2>4. Block Containers (&lt;div&gt;) &amp; Local Images</h2>
+            <div style="border: 2px solid #1f2937; padding: 12px; margin-bottom: 12px;">
+                <h3>Development Workspace</h3>
+                <img src="assets/workspace-hero.jpg" alt="Modern software engineering desk setup" width="600">
+                <p>First container showcasing a local relative image path inside the module assets directory.</p>
+            </div>
+
+            <div style="border: 2px solid #1f2937; padding: 12px;">
+                <h3>Cloud Architecture Environment</h3>
+                <img src="assets/tech-banner.jpg" alt="Cloud infrastructure and server concept" width="600">
+                <p>Second container illustrating block-level stacking in normal document flow.</p>
+            </div>
+        </section>
+
+        <!-- Interactive & Disabled Buttons -->
+        <section>
+            <h2>5. Button Controls</h2>
+            <button type="button" onclick="if (confirm('Confirm action?')) { alert('Action confirmed!'); }">
+                Interactive Button
+            </button>
+            <button type="button" disabled>Disabled Button</button>
+        </section>
+
+        <!-- Iframes: Local Document, Live App, YouTube & Google Maps -->
+        <section>
+            <h2>6. Embedded Content (&lt;iframe&gt;)</h2>
+
+            <h3>Local HTML Document Embed</h3>
+            <iframe title="Local HTML Snippet" src="iframe_snippet.html" width="640" height="360"></iframe>
+
+            <h3>Embedded Web Application</h3>
+            <iframe title="Web Application Preview" src="https://v0-biometric-attendance.vercel.app" width="800" height="450"></iframe>
+
+            <h3>Embedded YouTube Video</h3>
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/cGngUYGfU0A"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+
+            <h3>Embedded Google Map (Navi Mumbai Region)</h3>
+            <iframe
+                title="Navi Mumbai Map"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d120635.6822343346!2d72.9972736!3d19.113574399999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1795593163798!5m2!1sen!2sin"
+                width="600"
+                height="400"
+                style="border: 0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </section>
+    </main>
+</body>
+</html>

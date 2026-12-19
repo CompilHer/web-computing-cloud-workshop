@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 01 | Semantic HTML vs. Generic Div Comparison</title>
+</head>
+<body>
+    <header>
+        <h1>Semantic Landmarks vs. Generic &lt;div&gt; Containers</h1>
+        <p>Without CSS, semantic tags and generic containers look identical visually, but semantic tags give structure to browsers, screen readers, and search engines.</p>
+    </header>
+
+    <aside>
+        <h2>Left Sidebar (&lt;aside&gt;)</h2>
+        <p>Supplementary links or quick notes placed before the main content. (Decimal entity: &#128187;)</p>
+    </aside>
+
+    <main>
+        <!-- Part A: Semantic Section Elements -->
+        <section>
+            <h2>Part A — Using Semantic &lt;section&gt; Elements</h2>
+            <section>
+                <h3>About the Programme</h3>
+                <p>The Web Computing workshop bridges frontend fundamentals, backend APIs, relational databases, and AWS cloud deployment.</p>
+            </section>
+            <section>
+                <h3>Our Mission</h3>
+                <p>Build production-ready web applications with clean code structure, version control, and automated CI/CD pipelines.</p>
+            </section>
+            <section>
+                <h3>Core Deliverables</h3>
+                <p>Static cloud hosting, serverless ETL workflows, and a full-stack database-backed CRUD application.</p>
+            </section>
+        </section>
+
+        <hr>
+
+        <!-- Part B: Equivalent Generic Div Elements -->
+        <div>
+            <h2>Part B — Using Generic &lt;div&gt; Elements</h2>
+            <div>
+                <h3>About the Programme</h3>
+                <p>Rendered identically by the browser's default user-agent stylesheet, but conveys no landmark meaning to assistive technologies.</p>
+            </div>
+            <div>
+                <h3>Our Mission</h3>
+                <p>Generic containers are best reserved for purely visual grouping or layout wrappers when no semantic element fits.</p>
+            </div>
+            <div>
+                <h3>Core Deliverables</h3>
+                <p>Comparing Part A and Part B highlights why HTML semantics are evaluated independently of visual appearance.</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <article>
+            <h2>Standalone Article (&lt;article&gt;)</h2>
+            <p>An <code>&lt;article&gt;</code> represents self-contained content—such as a technical blog post, changelog entry, or news card—that makes sense on its own.</p>
+        </article>
+    </main>
+
+    <aside>
+        <h2>Right Sidebar (&lt;aside&gt;)</h2>
+        <p>Related resources placed after the main content. (Hexadecimal entity: &#x1F680;)</p>
+    </aside>
+
+    <footer>
+        <p>HTML5 Semantic Architecture Comparison</p>
+    </footer>
+</body>
+</html>

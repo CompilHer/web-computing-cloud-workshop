@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 01 | HTML5 Forms &amp; Client-Side Validation</title>
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px;">
+    <header style="background-color: #dbeafe; padding: 16px 20px; text-align: center; border-radius: 6px;">
+        <h1 style="margin: 0;">Student Workshop Registration Form</h1>
+        <p style="margin: 6px 0 0;">Demonstrating HTML5 form controls and native client-side validation</p>
+    </header>
+
+    <hr>
+
+    <main style="background-color: #f8fafc; padding: 20px; border: 1px solid #cbd5e1; border-radius: 6px;">
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset style="margin-bottom: 16px; padding: 14px;">
+                <legend><strong>Personal Details</strong></legend>
+
+                <p>
+                    <label for="fullName">Full Name:</label><br>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g., Aniket Aragkar" required minlength="2">
+                </p>
+
+                <p>
+                    <span>Gender:</span><br>
+                    <input type="radio" id="genderMale" name="gender" value="male" required>
+                    <label for="genderMale">Male</label>
+                    <input type="radio" id="genderFemale" name="gender" value="female">
+                    <label for="genderFemale">Female</label>
+                    <input type="radio" id="genderNonBinary" name="gender" value="non-binary">
+                    <label for="genderNonBinary">Non-binary</label>
+                    <input type="radio" id="genderOther" name="gender" value="prefer-not-to-say">
+                    <label for="genderOther">Prefer not to say</label>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </p>
+
+                <p>
+                    <label for="password">Password (min 8 characters):</label><br>
+                    <input type="password" id="password" name="password" placeholder="Enter strong password" minlength="8" required>
+                </p>
+
+                <p>
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age" min="16" max="100" placeholder="20">
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone" placeholder="+91-9876543210">
+                </p>
+
+                <p>
+                    <label for="portfolioUrl">GitHub / Portfolio URL:</label><br>
+                    <input type="url" id="portfolioUrl" name="portfolioUrl" placeholder="https://github.com/username">
+                </p>
+            </fieldset>
+
+            <fieldset style="margin-bottom: 16px; padding: 14px;">
+                <legend><strong>Schedule &amp; Course Preferences</strong></legend>
+
+                <p>
+                    <label for="startDate">Preferred Date:</label>
+                    <input type="date" id="startDate" name="startDate">
+                    &nbsp;&nbsp;
+                    <label for="sessionTime">Preferred Time:</label>
+                    <input type="time" id="sessionTime" name="sessionTime">
+                </p>
+
+                <p>
+                    <label for="targetMonth">Target Month:</label>
+                    <input type="month" id="targetMonth" name="targetMonth">
+                    &nbsp;&nbsp;
+                    <label for="targetWeek">Target Week:</label>
+                    <input type="week" id="targetWeek" name="targetWeek">
+                </p>
+
+                <p>
+                    <span>Areas of Interest:</span><br>
+                    <input type="checkbox" id="intHtml" name="interests" value="html">
+                    <label for="intHtml">HTML5</label>
+                    <input type="checkbox" id="intCss" name="interests" value="css">
+                    <label for="intCss">CSS3</label>
+                    <input type="checkbox" id="intJs" name="interests" value="js">
+                    <label for="intJs">JavaScript</label>
+                    <input type="checkbox" id="intCloud" name="interests" value="cloud">
+                    <label for="intCloud">Cloud Computing</label>
+                </p>
+
+                <p>
+                    <label for="subject">Primary Subject:</label><br>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Select Subject --</option>
+                        <option value="web-computing">Web Computing</option>
+                        <option value="database-systems">Database Systems</option>
+                        <option value="cloud-engineering">Cloud Engineering</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="technology">Specialization Track:</label><br>
+                    <select id="technology" name="technology">
+                        <option value="">-- Select Track --</option>
+                        <optgroup label="Web Development">
+                            <option value="frontend">Frontend Engineering</option>
+                            <option value="backend">Backend &amp; APIs</option>
+                        </optgroup>
+                        <optgroup label="Programming Languages">
+                            <option value="javascript">JavaScript (Node.js)</option>
+                            <option value="python">Python</option>
+                            <option value="java">Java</option>
+                        </optgroup>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset style="margin-bottom: 16px; padding: 14px;">
+                <legend><strong>Additional Inputs &amp; Feedback</strong></legend>
+
+                <p>
+                    <label for="feedback">Feedback (max 200 characters):</label><br>
+                    <textarea id="feedback" name="feedback" rows="4" cols="50" maxlength="200" placeholder="Share your expectations for the workshop..."></textarea>
+                </p>
+
+                <p>
+                    <label for="profileImage">Upload Profile Photo (.png, .jpg):</label><br>
+                    <input type="file" id="profileImage" name="profileImage" accept=".png, .jpg, .jpeg">
+                </p>
+
+                <p>
+                    <label for="themeColor">Preferred Accent Color:</label>
+                    <input type="color" id="themeColor" name="themeColor" value="#2563eb">
+                </p>
+
+                <p>
+                    <label for="experienceLevel">Prior Web Experience (0–100):</label><br>
+                    <input type="range" id="experienceLevel" name="experienceLevel" min="0" max="100" value="50">
+                </p>
+
+                <p>
+                    <label for="batchCode">Batch Code (Read-only):</label>
+                    <input type="text" id="batchCode" name="batchCode" value="TE-IT-2026" readonly>
+                </p>
+
+                <p>
+                    <label for="systemId">System Status (Disabled):</label>
+                    <input type="text" id="systemId" value="Active Enrollment" disabled>
+                </p>
+            </fieldset>
+
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 01 | HTML5 Multimedia — SVG, Video &amp; Audio</title>
+</head>
+<body>
+    <header style="display: flex; align-items: center; gap: 12px; background-color: #0f172a; color: #ffffff; padding: 14px 20px; border-radius: 6px;">
+        <img src="assets/brand-logo.svg" alt="Workshop Brand Logo" width="44" height="44">
+        <h1 style="margin: 0; font-family: system-ui, sans-serif; font-size: 1.4rem;">
+            HTML5 Multimedia: SVG, Video &amp; Audio
+        </h1>
+    </header>
+
+    <main style="font-family: system-ui, sans-serif; margin-top: 20px;">
+        <section>
+            <h2>1. Native HTML5 Video (&lt;video&gt;)</h2>
+            <video width="640" height="360" controls preload="metadata">
+                <source src="assets/coding-demo.mp4" type="video/mp4">
+                Your browser does not support the HTML5 video element.
+            </video>
+        </section>
+
+        <section style="margin-top: 24px;">
+            <h2>2. Native HTML5 Audio (&lt;audio&gt;)</h2>
+            <audio controls preload="metadata">
+                <source src="assets/sample-audio.mp3" type="audio/mpeg">
+                <source src="https://samplelib.com/mp3/sample-3s.mp3" type="audio/mpeg">
+                Your browser does not support the HTML5 audio element.
+            </audio>
+        </section>
+    </main>
+</body>
+</html>
