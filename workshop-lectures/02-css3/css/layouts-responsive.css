@@ -1,0 +1,208 @@
+:root {
+    --bg-mobile: #eff6ff;
+    --bg-tablet: #ecfdf5;
+    --bg-desktop: #f8fafc;
+    --primary-color: #1d4ed8;
+    --accent-color: #0f766e;
+    --surface-color: #ffffff;
+    --border-color: #cbd5e1;
+    --text-color: #0f172a;
+    --radius-md: 10px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-mobile);
+    color: var(--text-color);
+    transition: background-color 0.25s ease;
+}
+
+.layout-header {
+    max-width: 1024px;
+    margin: 0 auto 24px;
+    padding: 20px;
+    background-color: #0f172a;
+    color: #ffffff;
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.layout-header h1 {
+    margin: 0 0 8px;
+}
+
+.breakpoint-badge {
+    display: inline-block;
+    margin: 0;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background-color: var(--primary-color);
+    font-size: 0.9rem;
+}
+
+.layout-main {
+    max-width: 1024px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.panel {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px;
+}
+
+.panel h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+    color: var(--primary-color);
+}
+
+.var-sample {
+    margin: 0;
+    padding: 14px;
+    border-left: 4px solid var(--accent-color);
+    background-color: #f1f5f9;
+}
+
+/* Flexbox Row */
+.flex-row-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    padding: 14px;
+    background-color: #dcfce7;
+    border: 2px solid #166534;
+    border-radius: var(--radius-md);
+}
+
+.flex-item {
+    flex: 1 1 220px;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 2px dashed #15803d;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Flexbox Column */
+.flex-col-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 14px;
+    background-color: #dbeafe;
+    border: 2px solid #1e40af;
+    border-radius: var(--radius-md);
+}
+
+.media-box {
+    border: 2px solid #334155;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #0f172a;
+    max-height: 260px;
+}
+
+.media-box img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+/* CSS Grid — Mobile First (1 column) */
+.grid-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 14px;
+    background-color: #e2e8f0;
+    border: 2px solid #475569;
+    border-radius: var(--radius-md);
+}
+
+.grid-card {
+    padding: 18px;
+    background-color: #ffffff;
+    border: 2px solid #64748b;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* CSS Grid Image Tiles */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
+    background-color: #1e293b;
+    border-radius: var(--radius-md);
+}
+
+.gallery-tile {
+    height: 150px;
+    border: 2px solid #94a3b8;
+    border-radius: 8px;
+    background-image: url("../assets/tech-banner.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+}
+
+.gallery-tile span {
+    background-color: rgba(15, 23, 42, 0.8);
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+/* Mobile-First Responsive Media Queries */
+@media (min-width: 600px) {
+    body {
+        background-color: var(--bg-tablet);
+    }
+
+    .grid-cards,
+    .grid-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .breakpoint-badge::after {
+        content: " — Active Breakpoint: Tablet (>= 600px)";
+    }
+}
+
+@media (min-width: 992px) {
+    body {
+        background-color: var(--bg-desktop);
+    }
+
+    .grid-cards,
+    .grid-gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .breakpoint-badge {
+        background-color: var(--accent-color);
+    }
+
+    .breakpoint-badge::after {
+        content: " — Active Breakpoint: Desktop (>= 992px)";
+    }
+}

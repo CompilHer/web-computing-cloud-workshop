@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 Flexbox, Grid, Variables &amp; Responsive Design</title>
+    <link rel="stylesheet" href="css/layouts-responsive.css">
+</head>
+<body>
+    <header class="layout-header">
+        <h1>Flexbox, CSS Grid &amp; Responsive Breakpoints</h1>
+        <p class="breakpoint-badge">Resize the browser window to observe mobile-first media query transitions.</p>
+    </header>
+
+    <main class="layout-main">
+        <!-- Box Model Summary -->
+        <section class="panel">
+            <h2>1. CSS Custom Properties (:root Variables)</h2>
+            <p class="var-sample">
+                Colors, spacing tokens, and border radii on this page are driven by <code>:root</code> CSS variables so themes can be updated in one place.
+            </p>
+        </section>
+
+        <!-- Flexbox Row -->
+        <section class="panel">
+            <h2>2. Flexbox Row Layout</h2>
+            <div class="flex-row-container">
+                <div class="flex-item">Flex Item 1 — Horizontal alignment with <code>justify-content</code></div>
+                <div class="flex-item">Flex Item 2 — Equal spacing managed via <code>gap</code></div>
+                <div class="flex-item">Flex Item 3 — Wraps cleanly on narrow viewports</div>
+            </div>
+        </section>
+
+        <!-- Flexbox Column with Media -->
+        <section class="panel">
+            <h2>3. Flexbox Column Layout with Responsive Images</h2>
+            <div class="flex-col-container">
+                <div class="media-box">
+                    <img src="assets/workspace-hero.jpg" alt="Developer desk workspace">
+                </div>
+                <div class="media-box">
+                    <img src="assets/tech-banner.jpg" alt="Server and code background">
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS Grid Text Cards -->
+        <section class="panel">
+            <h2>4. CSS Grid — Multi-Column Card Layout</h2>
+            <div class="grid-cards">
+                <div class="grid-card">Grid Cell 01</div>
+                <div class="grid-card">Grid Cell 02</div>
+                <div class="grid-card">Grid Cell 03</div>
+                <div class="grid-card">Grid Cell 04</div>
+                <div class="grid-card">Grid Cell 05</div>
+                <div class="grid-card">Grid Cell 06</div>
+            </div>
+        </section>
+
+        <!-- CSS Grid Background Image Gallery -->
+        <section class="panel">
+            <h2>5. CSS Grid — Background Image Tiles</h2>
+            <div class="grid-gallery">
+                <div class="gallery-tile"><span>Tile 1</span></div>
+                <div class="gallery-tile"><span>Tile 2</span></div>
+                <div class="gallery-tile"><span>Tile 3</span></div>
+                <div class="gallery-tile"><span>Tile 4</span></div>
+                <div class="gallery-tile"><span>Tile 5</span></div>
+                <div class="gallery-tile"><span>Tile 6</span></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

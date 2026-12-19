@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 Animations, Keyframes &amp; Hover Effects</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/hover-effects.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <main class="showcase">
+        <header class="animate__animated animate__fadeInDown">
+            <h1>CSS3 Animations &amp; Micro-Interactions</h1>
+            <p>Combining custom <code>@keyframes</code>, Animate.css utilities, and CSS hover transitions.</p>
+        </header>
+
+        <section class="demo-grid">
+            <div class="demo-card animate__animated animate__tada">
+                <h2>Animate.css</h2>
+                <p>Triggered on page load using <code>animate__animated animate__tada</code>.</p>
+            </div>
+
+            <div class="demo-card">
+                <h2>Hover Buzz</h2>
+                <p>Hover over the button below to trigger the <code>.hvr-buzz</code> keyframe animation.</p>
+                <button type="button" class="action-btn hvr-buzz">Hover to Buzz</button>
+            </div>
+
+            <div class="demo-card">
+                <h2>Hover Wobble Vertical</h2>
+                <p>Hover over the button below to trigger the <code>.hvr-wobble-vertical</code> animation.</p>
+                <button type="button" class="action-btn secondary hvr-wobble-vertical">Hover to Wobble</button>
+            </div>
+
+            <div class="demo-card">
+                <h2>Custom @keyframes</h2>
+                <p>Continuous pulse and color-shift animation defined natively in CSS3.</p>
+                <div class="pulse-box" aria-label="Animated status indicator">Live</div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

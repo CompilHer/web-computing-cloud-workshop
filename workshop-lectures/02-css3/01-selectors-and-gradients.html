@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 Selectors, Combinators &amp; Gradients</title>
+    <link rel="stylesheet" href="css/selectors.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>CSS3 Selectors &amp; Linear Gradients</h1>
+        <p>Demonstrating class, ID, child combinator, and structural pseudo-class selectors.</p>
+    </header>
+
+    <main class="content-wrapper">
+        <section>
+            <h2>Class Selectors (.even &amp; .odd)</h2>
+            <p class="card even">Element styled with the <code>.even</code> class and a light vertical gradient.</p>
+            <p class="card odd">Element styled with the <code>.odd</code> class and a medium slate gradient.</p>
+            <p class="card even">Reusable classes keep styling consistent across repeating UI elements.</p>
+            <p class="card odd">Specificity determines which rule wins when multiple selectors match an element.</p>
+        </section>
+
+        <section>
+            <h2>Child Combinator &amp; :nth-child()</h2>
+            <div class="striped-list">
+                <p>First direct child paragraph (matched by <code>.striped-list &gt; p:nth-child(odd)</code>).</p>
+                <p>Second direct child paragraph (matched by <code>.striped-list &gt; p:nth-child(even)</code>).</p>
+                <p>Third direct child paragraph (matched by <code>.striped-list &gt; p:nth-child(odd)</code>).</p>
+                <p>Fourth direct child paragraph (matched by <code>.striped-list &gt; p:nth-child(even)</code>).</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Compound Tag + ID / Class Selectors</h2>
+            <div class="selector-examples">
+                <h3 id="id-example">Styled via Compound ID Selector (h3#id-example)</h3>
+                <h3 class="class-example">Styled via Compound Class Selector (h3.class-example)</h3>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

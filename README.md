@@ -32,7 +32,7 @@ Coursework, hands-on lecture practice, practical labs, and cloud-deployed projec
 | Module | Coverage | Folder | Status |
 | :--- | :--- | :--- | :---: |
 | **01. HTML5** | Core & semantic tags, tables, lists, iframes, SVG/video/audio, forms, URLs/HTTPS, HTTP fundamentals | [`workshop-lectures/01-html5`](./workshop-lectures/01-html5) | ✅ Completed |
-| **02. CSS3 & Responsive Design** | Selectors, Google Fonts, Box Model, Flexbox, Grid, CSS variables, media queries, animations, APM/minification | [`workshop-lectures/02-css3`](./workshop-lectures/02-css3) | 🟡 In Progress |
+| **02. CSS3 & Responsive Design** | Selectors, Google Fonts, Box Model, Flexbox, Grid, CSS variables, media queries, animations, APM/minification | [`workshop-lectures/02-css3`](./workshop-lectures/02-css3) | ✅ Completed |
 | **03. Bootstrap 5** | CDNs, versioning & integrity hashing, grid system, cards, responsive navbar, hero, sidebar, carousels | [`workshop-lectures/03-bootstrap5`](./workshop-lectures/03-bootstrap5) | 🟡 In Progress |
 | **04. Git & GitHub** | Local Git workflows, branching, merge conflict resolution, remotes, GitHub Pages, OSS & Agile concepts | [`workshop-lectures/04-git-and-github`](./workshop-lectures/04-git-and-github) | 🟡 In Progress |
 | **05. JavaScript** | DOM manipulation, event handling, `querySelectorAll`, Fetch API & core JavaScript fundamentals | [`workshop-lectures/05-javascript`](./workshop-lectures/05-javascript) | 🟡 In Progress |

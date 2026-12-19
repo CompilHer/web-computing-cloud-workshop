@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 Typography, Borders &amp; Box Model</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/typography-boxmodel.css">
+</head>
+<body>
+    <main class="page-sheet">
+        <h1 class="display-heading">Typography, Borders &amp; Box Model</h1>
+
+        <section>
+            <h2>1. Web-Safe &amp; External Google Fonts</h2>
+            <p id="p1">Monospace stack (Courier New / monospace) paired with a groove border style.</p>
+            <p id="p2">Serif stack (Georgia / Times New Roman) demonstrating distinct border styles on all four sides (solid, dashed, ridge, dotted).</p>
+            <p id="p3">Sans-serif stack with custom dashed underline text decoration and thickness.</p>
+            <p class="font-mono">Loaded via Google Fonts: JetBrains Mono is optimized for code blocks and technical documentation.</p>
+            <p class="font-editorial">Loaded via Google Fonts: Playfair Display provides high-contrast serif typography for editorial headings.</p>
+        </section>
+
+        <section>
+            <h2>2. CSS Box Model &amp; Rounded Card Exercise</h2>
+            <figure class="featured-card">
+                <img src="assets/workspace-hero.jpg" alt="Clean software engineering desk setup">
+                <figcaption>
+                    Demonstrating explicit width, horizontal padding, rounded borders, and centered layout spacing.
+                </figcaption>
+            </figure>
+
+            <div class="box-model-demo">
+                <strong>Box Model Inspector Block:</strong>
+                <code>padding: 20px</code> &bull; <code>border: 4px solid #0f172a</code> &bull; <code>margin: 24px 0</code> &bull; <code>min-width: 50%</code>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
