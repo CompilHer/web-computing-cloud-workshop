@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Selectors, Styling &amp; Event Handling</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            max-width: 820px;
+            margin: 32px auto;
+            padding: 0 16px;
+            color: #0f172a;
+            background-color: #f8fafc;
+        }
+        .panel {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        button {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            background-color: #1e293b;
+            color: #ffffff;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #334155;
+        }
+        button.secondary {
+            background-color: #0284c7;
+        }
+        .note-item {
+            padding: 10px 14px;
+            background-color: #f1f5f9;
+            border-left: 4px solid #2563eb;
+            border-radius: 4px;
+            margin: 8px 0;
+            transition: background-color 0.2s ease;
+        }
+        .hover-box {
+            padding: 12px 16px;
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+        }
+        .status-text {
+            font-size: 0.9rem;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="heading">DOM Manipulation &amp; Event Handling</h1>
+    </header>
+
+    <!-- Section 1: DOM Structure & Node Inspection -->
+    <section class="panel">
+        <h2>1. Document Object Model (DOM) Structure</h2>
+        <p id="dom-definition">
+            The Document Object Model (DOM) is a programming interface for web documents. It represents the page as a tree of nodes and objects so JavaScript can dynamically update structure, styles, and content.
+        </p>
+
+        <h3>Core Subjects</h3>
+        <ul id="subjects">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+        </ul>
+    </section>
+
+    <!-- Section 2: mouseover / mouseout & innerHTML Mutation -->
+    <section class="panel">
+        <h2>2. Pointer Events (<code>mouseover</code> &amp; <code>mouseout</code>)</h2>
+        <div class="controls">
+            <button id="hover-btn" type="button" class="secondary">Hover Over Me</button>
+        </div>
+        <p id="hover-output" class="hover-box">
+            Move your cursor over the button above to dynamically update this paragraph via <code>innerHTML</code>.
+        </p>
+    </section>
+
+    <!-- Section 3: querySelectorAll, forEach Styling & Dynamic Removal -->
+    <section class="panel">
+        <h2>3. Batch Styling (<code>forEach</code>) &amp; Element Removal</h2>
+        <div class="controls">
+            <button id="highlight-btn" type="button" class="secondary">Highlight All Paragraphs</button>
+            <button id="remove-btn" type="button">Remove Last Paragraph</button>
+            <button id="reset-btn" type="button">Reset Section</button>
+        </div>
+        <p id="status" class="status-text">Remaining paragraphs: 4</p>
+
+        <div id="paragraph-container">
+            <p class="note-item">1. Event listeners attach callback functions to user interactions such as clicks and pointer movement.</p>
+            <p class="note-item">2. <code>document.querySelectorAll()</code> returns a static NodeList matching a CSS selector.</p>
+            <p class="note-item">3. Iterating with <code>.forEach()</code> updates inline styles across every matched element.</p>
+            <p class="note-item">4. Calling <code>element.remove()</code> detaches the targeted node from the live DOM tree.</p>
+        </div>
+    </section>
+
+    <script>
+        // 1. Inspect DOM nodes in DevTools console
+        console.log("Heading (#heading):", document.getElementById("heading").textContent.trim());
+        console.log("Subjects count (#subjects li):", document.querySelectorAll("#subjects li").length);
+
+        // 2. mouseover & mouseout event handlers
+        const hoverBtn = document.getElementById("hover-btn");
+        const hoverOutput = document.getElementById("hover-output");
+        const defaultHoverText = hoverOutput.innerHTML;
+
+        function handleMouseOver() {
+            hoverOutput.innerHTML = "<strong>mouseover triggered:</strong> Paragraph content updated dynamically via <code>innerHTML</code>.";
+        }
+
+        hoverBtn.addEventListener("mouseover", handleMouseOver);
+        hoverBtn.addEventListener("mouseout", function () {
+            hoverOutput.innerHTML = defaultHoverText;
+        });
+
+        // 3. querySelectorAll + forEach inline styling & element.remove()
+        const highlightBtn = document.getElementById("highlight-btn");
+        const removeBtn = document.getElementById("remove-btn");
+        const resetBtn = document.getElementById("reset-btn");
+        const container = document.getElementById("paragraph-container");
+        const statusText = document.getElementById("status");
+        const initialMarkup = container.innerHTML;
+        let isHighlighted = false;
+
+        function updateStatus() {
+            const count = container.querySelectorAll("p").length;
+            statusText.textContent = count > 0
+                ? `Remaining paragraphs: ${count}`
+                : "All paragraphs removed. Click 'Reset Section' to restore.";
+        }
+
+        highlightBtn.addEventListener("click", function () {
+            isHighlighted = !isHighlighted;
+            const paragraphs = container.querySelectorAll("p");
+            paragraphs.forEach(function (el) {
+                el.style.backgroundColor = isHighlighted ? "#fef3c7" : "#f1f5f9";
+                el.style.borderLeftColor = isHighlighted ? "#d97706" : "#2563eb";
+            });
+            highlightBtn.textContent = isHighlighted ? "Clear Highlight" : "Highlight All Paragraphs";
+        });
+
+        removeBtn.addEventListener("click", function () {
+            const paragraphs = container.querySelectorAll("p");
+            if (paragraphs.length === 0) {
+                return;
+            }
+            const lastParagraph = paragraphs[paragraphs.length - 1];
+            lastParagraph.remove();
+            updateStatus();
+        });
+
+        resetBtn.addEventListener("click", function () {
+            container.innerHTML = initialMarkup;
+            isHighlighted = false;
+            highlightBtn.textContent = "Highlight All Paragraphs";
+            updateStatus();
+        });
+    </script>
+</body>
+</html>

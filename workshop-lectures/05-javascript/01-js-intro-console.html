@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Introduction &amp; Console Output</title>
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 720px; margin: 32px auto; padding: 0 16px;">
+    <h1>JavaScript Introduction</h1>
+    <p>Open Browser DevTools (<strong>F12 &rarr; Console</strong>) to view script output logged during page execution.</p>
+
+    <script>
+        const greeting = "Hello, World!";
+        const moduleName = "JavaScript Fundamentals";
+
+        console.log(greeting);
+        console.info("Loaded module:", moduleName);
+        console.table([
+            { runtime: "Browser Engine", example: "V8 (Chrome / Brave)" },
+            { runtime: "Server Runtime", example: "Node.js" }
+        ]);
+    </script>
+</body>
+</html>

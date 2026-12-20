@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API | Random User Directory</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 0 16px;
+        }
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+        }
+        button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            background-color: #0f172a;
+            color: #ffffff;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 18px;
+        }
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        .profile-box {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            background-color: #f1f5f9;
+            border-radius: 8px;
+        }
+        .profile-box img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 2px solid #0f172a;
+        }
+        .profile-meta p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <h1>Random User Generator (Fetch API)</h1>
+        <p>Fetches JSON data asynchronously from <code>https://randomuser.me/api</code> and renders the parsed response into the DOM.</p>
+
+        <button id="fetch-btn" type="button">Get Random User</button>
+
+        <div id="user-details">
+            <p>Click the button above to load a user profile.</p>
+        </div>
+    </main>
+
+    <script>
+        const fetchBtn = document.getElementById("fetch-btn");
+        const userDetails = document.getElementById("user-details");
+
+        fetchBtn.addEventListener("click", function () {
+            fetchBtn.disabled = true;
+            userDetails.innerHTML = "<p>Loading user profile...</p>";
+
+            fetch("https://randomuser.me/api")
+                .then(function (response) {
+                    if (!response.ok) {
+                        throw new Error(`HTTP Error: ${response.status}`);
+                    }
+                    return response.json();
+                })
+                .then(function (data) {
+                    const user = data.results[0];
+                    const fullName = `${user.name.title} ${user.name.first} ${user.name.last}`;
+                    const email = user.email;
+                    const location = `${user.location.city}, ${user.location.state}, ${user.location.country}`;
+                    const avatarUrl = user.picture.medium;
+
+                    userDetails.innerHTML = `
+                        <div class="profile-box">
+                            <img src="${avatarUrl}" alt="Profile picture of ${fullName}">
+                            <div class="profile-meta">
+                                <p><strong>Name:</strong> ${fullName}</p>
+                                <p><strong>Email:</strong> ${email}</p>
+                                <p><strong>Location:</strong> ${location}</p>
+                            </div>
+                        </div>
+                    `;
+                })
+                .catch(function (error) {
+                    userDetails.innerHTML = "<p>Failed to load user details. Check network connectivity and try again.</p>";
+                    console.error("Fetch error:", error);
+                })
+                .finally(function () {
+                    fetchBtn.disabled = false;
+                });
+        });
+    </script>
+</body>
+</html>
