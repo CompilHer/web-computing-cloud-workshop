@@ -37,7 +37,7 @@ Coursework, hands-on lecture practice, practical labs, and cloud-deployed projec
 | **04. Git & GitHub** | Local Git workflows, branching, merge conflict resolution, remotes, GitHub Pages, OSS & Agile concepts | [`workshop-lectures/04-git-and-github`](./workshop-lectures/04-git-and-github) | ✅ Completed |
 | **05. JavaScript** | DOM manipulation, event handling, `querySelectorAll`, Fetch API & core JavaScript fundamentals | [`workshop-lectures/05-javascript`](./workshop-lectures/05-javascript) | ✅ Completed |
 | **06. MS SQL Server** | RDBMS concepts, SSMS GUI & scripting, `TodoAppDB` schema design, seed data, CRUD & JOINs | [`workshop-lectures/06-mssql-server`](./workshop-lectures/06-mssql-server) | ✅ Completed |
-| **07. Node.js & Express.js** | Express.js setup, routing, HTTP methods (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) & status codes | [`workshop-lectures/07-expressjs`](./workshop-lectures/07-expressjs) | 🟡 In Progress |
+| **07. Node.js & Express.js** | Express.js setup, routing, HTTP methods (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) & status codes | [`workshop-lectures/07-expressjs`](./workshop-lectures/07-expressjs) | ✅ Completed |
 | **08. AWS Cloud & Architecture** | IAM, S3, EC2, RDS, Lambda, SNS, IaaS/PaaS/SaaS/IaC, CI/CD pipelines & cloud architectural diagrams | [`workshop-lectures/08-aws-cloud-concepts`](./workshop-lectures/08-aws-cloud-concepts) | 🟡 In Progress |
 
 ---

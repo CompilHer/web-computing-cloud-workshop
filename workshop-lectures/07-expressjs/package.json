@@ -1,0 +1,22 @@
+{
+  "name": "express-fundamentals",
+  "version": "1.0.0",
+  "description": "Node.js HTTP server, Express.js routing, HTTP methods, and status codes practice.",
+  "main": "02-express-basic-app.js",
+  "scripts": {
+    "start:http": "node 01-node-http-server.mjs",
+    "start:basic": "node 02-express-basic-app.js",
+    "start:crud": "node 03-express-http-methods-status.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "http-methods"
+  ],
+  "author": "Aniket Aragkar",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
