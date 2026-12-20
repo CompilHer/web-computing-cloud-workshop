@@ -12,7 +12,7 @@ Coursework, hands-on lecture practice, practical labs, and cloud-deployed projec
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | **1** | Profile Landing Page | HTML5, CSS3, Bootstrap 5, JavaScript, GitHub Pages | [`projects/01-profile-landing-page`](./projects/01-profile-landing-page) | 🟡 In Progress | _Pending GitHub Pages URL_ |
 | **2** | Currency Rates ETL Pipeline | AWS Lambda (Node.js), Amazon S3, Amazon SNS | [`projects/02-currency-rates-etl-pipeline`](./projects/02-currency-rates-etl-pipeline) | ✅ Completed | _Serverless (Logs & Proof in README)_ |
-| **3** | Static Website Deployment (CI/CD) | HTML5, Amazon S3, GitHub Actions | [`project-static-website-cicd`](./project-static-website-cicd) | 🟡 In Progress | _Pending S3 Website Endpoint URL_ |
+| **3** | Static Website Deployment (CI/CD) | HTML5, Amazon S3, GitHub Actions | [`project-static-website-cicd`](./project-static-website-cicd) | ✅ Completed | _Verified via S3 Endpoint (Proofs in README)_ |
 | **4** | Full-Stack To-Do CRUD Application | Node.js, Express.js, EJS, MS SQL Server, AWS EC2 | [`projects/04-todo-crud-app-ec2`](./projects/04-todo-crud-app-ec2) | 🟡 In Progress | _Pending EC2 Public URL_ |
 
 ---
