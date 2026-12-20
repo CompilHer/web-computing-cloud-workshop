@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Website CI/CD | Amazon S3 &amp; GitHub Actions</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f8fafc;
+        }
+        .card {
+            max-width: 640px;
+            width: 100%;
+            background-color: #ffffff;
+            color: #0f172a;
+            border-radius: 14px;
+            padding: 36px 32px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+        }
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background-color: #dcfce7;
+            color: #166534;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+        h1 {
+            margin: 0 0 12px;
+            font-size: 1.85rem;
+            line-height: 1.25;
+        }
+        p {
+            margin: 0 0 18px;
+            color: #475569;
+            line-height: 1.6;
+        }
+        .pipeline-steps {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 22px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+            gap: 8px;
+        }
+        .pipeline-steps li {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 10px 8px;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .footer {
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.88rem;
+            color: #64748b;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <span class="badge">CI/CD Active &bull; Deployed via GitHub Actions</span>
+        <h1>Static Website Hosting on Amazon S3</h1>
+        <p>
+            This static site is hosted on <strong>Amazon S3</strong> (Mumbai <code>ap-south-1</code>) and automatically validated and synchronized on every push to the <code>main</code> branch via <strong>GitHub Actions</strong>.
+        </p>
+        <ul class="pipeline-steps">
+            <li>1. Build</li>
+            <li>2. Unit Tests</li>
+            <li>3. S3 Sync</li>
+            <li>4. Summary</li>
+            <li>5. Notify</li>
+        </ul>
+        <div class="footer">
+            <span><strong>Author:</strong> Aniket Aragkar</span>
+            <span><strong>Stack:</strong> HTML5 &bull; AWS S3 &bull; GitHub Actions</span>
+        </div>
+    </main>
+</body>
+</html>
