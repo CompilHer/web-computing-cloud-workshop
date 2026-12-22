@@ -21,7 +21,7 @@ Coursework, hands-on lecture practice, practical labs, and cloud-deployed projec
 
 | # | Lab Module | Scope | Folder | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **1** | JavaScript DOM Manipulation & Interaction | Interactive DOM & event-handling exercises (Labs 1–20 & 22; separate HTML + `script.js`) | [`practical-labs/javascript-dom-labs`](./practical-labs/javascript-dom-labs) | ⬜ Pending |
+| **1** | JavaScript DOM Manipulation & Interaction | Interactive DOM & event-handling exercises (Labs 1–20 & 22; separate HTML + `script.js`) | [`practical-labs/javascript-dom-labs`](./practical-labs/javascript-dom-labs) | ✅ Completed |
 | **2** | JavaScript Core Fundamentals (Node.js) | Variables, conditionals, loops, strings, arrays, functions & objects (Labs 21–50) | [`practical-labs/javascript-core-labs`](./practical-labs/javascript-core-labs) | ✅ Completed |
 | **3** | MS SQL Server `TodoAppDB` Practical Labs | Schema DDL, seed data & 34 DQL, DML, and DDL query exercises | [`practical-labs/mssql-todoapp-labs`](./practical-labs/mssql-todoapp-labs) | ✅ Completed |
 | **4** | AWS S3 Practical Labs | 18 bucket, storage class, versioning & static hosting exercises via Console & CLI | [`practical-labs/aws-s3-labs`](./practical-labs/aws-s3-labs) | ⬜ Pending |

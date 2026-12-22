@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 18 | Tab-Based Content Switching</title>
+    <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+    <main class="card">
+        <a class="back-link" href="../index.html">&larr; Back to DOM Labs Index</a>
+<h1>Lab 18: Tab-Based Content Switching</h1>
+        <div class="controls">
+            <button id="tab-home" type="button" class="tab-btn active">Home</button>
+            <button id="tab-about" type="button" class="tab-btn">About</button>
+            <button id="tab-contact" type="button" class="tab-btn">Contact</button>
+        </div>
+
+        <section id="section-home" class="tab-section">
+            <h2>Home</h2>
+            <p>Welcome! Switching tabs hides inactive sections and reveals the selected view without reloading the page.</p>
+        </section>
+
+        <section id="section-about" class="tab-section hidden">
+            <h2>About</h2>
+            <p>Built using <code>getElementById()</code>, <code>addEventListener()</code>, and <code>classList.add()</code> / <code>remove()</code>.</p>
+        </section>
+
+        <section id="section-contact" class="tab-section hidden">
+            <h2>Contact</h2>
+            <p>Reach out via GitHub or email for project collaboration and coursework discussions.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

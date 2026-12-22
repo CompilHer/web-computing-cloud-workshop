@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 22 | Dynamic Table Row Creation</title>
+    <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+    <main class="card">
+        <a class="back-link" href="../index.html">&larr; Back to DOM Labs Index</a>
+<h1>Lab 22: Dynamic Table Row Creation</h1>
+        <label for="person-name">Name:</label>
+        <input id="person-name" type="text" placeholder="Enter name">
+        <label for="person-age">Age:</label>
+        <input id="person-age" type="number" min="1" max="120" placeholder="Enter age">
+        <button id="add-row-btn" type="button">Add Row</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                </tr>
+            </thead>
+            <tbody id="people-table-body"></tbody>
+        </table>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

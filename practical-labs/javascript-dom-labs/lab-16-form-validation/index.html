@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 16 | Form Validation</title>
+    <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+    <main class="card">
+        <a class="back-link" href="../index.html">&larr; Back to DOM Labs Index</a>
+<h1>Lab 16: Registration Form Validation</h1>
+        <form id="registration-form" novalidate>
+            <label for="full-name">Name:</label>
+            <input id="full-name" type="text" placeholder="Enter your full name">
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="you@example.com">
+
+            <label for="password">Password:</label>
+            <input id="password" type="password" placeholder="Enter a password">
+
+            <button type="submit">Register</button>
+        </form>
+        <p id="validation-msg" class="output">Fill out all fields and click Register.</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
