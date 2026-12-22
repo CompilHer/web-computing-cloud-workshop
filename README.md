@@ -21,9 +21,10 @@ Coursework, hands-on lecture practice, practical labs, and cloud-deployed projec
 
 | # | Lab Module | Scope | Folder | Status |
 | :--- | :--- | :--- | :--- | :---: |
-| **1** | JavaScript DOM Manipulation & Interaction | Interactive DOM & event-handling exercises (separate HTML + `script.js`) | [`practical-labs/javascript-dom-labs`](./practical-labs/javascript-dom-labs) | ⬜ Pending |
-| **2** | MS SQL Server `TodoAppDB` Practical Labs | Schema DDL, seed data & DQL, DML, and DDL query exercises | [`practical-labs/mssql-todoapp-labs`](./practical-labs/mssql-todoapp-labs) | ⬜ Pending |
-| **3** | AWS S3 Practical Labs | Bucket operations, storage classes, versioning & static hosting via Console & CLI | [`practical-labs/aws-s3-labs`](./practical-labs/aws-s3-labs) | ⬜ Pending |
+| **1** | JavaScript DOM Manipulation & Interaction | Interactive DOM & event-handling exercises (Labs 1–20 & 22; separate HTML + `script.js`) | [`practical-labs/javascript-dom-labs`](./practical-labs/javascript-dom-labs) | ⬜ Pending |
+| **2** | JavaScript Core Fundamentals (Node.js) | Variables, conditionals, loops, strings, arrays, functions & objects (Labs 21–50) | [`practical-labs/javascript-core-labs`](./practical-labs/javascript-core-labs) | ⬜ Pending |
+| **3** | MS SQL Server `TodoAppDB` Practical Labs | Schema DDL, seed data & 34 DQL, DML, and DDL query exercises | [`practical-labs/mssql-todoapp-labs`](./practical-labs/mssql-todoapp-labs) | ✅ Completed |
+| **4** | AWS S3 Practical Labs | 18 bucket, storage class, versioning & static hosting exercises via Console & CLI | [`practical-labs/aws-s3-labs`](./practical-labs/aws-s3-labs) | ⬜ Pending |
 
 ---
 
@@ -70,9 +71,10 @@ Coursework, hands-on lecture practice, practical labs, and cloud-deployed projec
 │   ├── 07-expressjs/
 │   └── 08-aws-cloud-concepts/
 ├── practical-labs/                              # Practical lab exercises
-│   ├── javascript-dom-labs/
-│   ├── mssql-todoapp-labs/
-│   └── aws-s3-labs/
+│   ├── javascript-dom-labs/                     # Labs 1–20 & 22: DOM manipulation & events
+│   ├── javascript-core-labs/                    # Labs 21–50: Node.js core fundamentals
+│   ├── mssql-todoapp-labs/                      # Labs 01–34: TodoAppDB DQL, DML & DDL
+│   └── aws-s3-labs/                             # Labs 01–18: S3 Console & CLI operations
 ├── projects/
 │   ├── 01-profile-landing-page/                 # Project 1: GitHub Pages Portfolio
 │   ├── 02-currency-rates-etl-pipeline/          # Project 2: AWS Lambda + S3 + SNS ETL
